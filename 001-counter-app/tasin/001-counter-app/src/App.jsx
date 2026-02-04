@@ -1,11 +1,11 @@
-import React from 'react'
-import CounterButtons from './components/CounterButtons.jsx'
-import Header from './components/Header.jsx'
-import Display from './components/Display.jsx'
-
-
-import { useState } from 'react'
-import './App.css'
+ import React, { useState } from 'react'
+ import Header from './components/Header.jsx'
+ import CounterButtons from './components/CounterButtons.jsx'
+ import Display from './components/Display.jsx'
+ 
+ 
+ import './App.css'
+import { use } from 'react'
 
 function App() {
  // let count=0;
@@ -20,16 +20,17 @@ function App() {
   }
 
   return (
-    <div className="bg-white p-6 rounded-lg shadow-lg flex flex-col items-center gap-4">
-
-
+   <div className='bg-blue-100 p-6 rounded-lg shadow-2xl flex flex-col items-center gap-4'>
+    
     <Header />
     <Display currentCount={count} />
     <div className='mt-6'>
       <CounterButtons increment={increase} decrement={decrease} />
     </div>
-    </div>
+    
+   </div>
   )
 }
 
-export default App
+export default App;
+
